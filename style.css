@@ -365,6 +365,7 @@ footer small { font-size: clamp(8px, 1.3vw, 11px);
   display: flex;
   flex-direction: column;
   position: relative;
+  background: var(--deep-forest);
 }
 
 .collage-grid {
@@ -391,18 +392,14 @@ footer small { font-size: clamp(8px, 1.3vw, 11px);
 }
 
 .collage-toggle {
-  position: absolute;
-  z-index: 1;
-  left: 50%;
-  bottom: 16px;
-  transform: translateX(-50%);
-  margin: 0;
-  padding: 12px 28px;
+  align-self: center;
+  margin: 6px 0;
+  padding: 8px 20px;
   border: 2px solid var(--deep-forest);
   background: var(--deep-forest);
   color: white;
   font: inherit;
-  font-size: clamp(14px, 1.8vw, 18px);
+  font-size: clamp(12px, 1.4vw, 16px);
   font-weight: 700;
   letter-spacing: .08em;
   cursor: pointer;
