@@ -417,6 +417,10 @@ footer small { font-size: clamp(8px, 1.3vw, 11px);
   display: none;
 }
 
+.additional-collage-grid > .collage-item:nth-last-child(-n + 2) {
+  grid-column: span 2;
+}
+
 /* Unique Grid Item Variations */
 .item-large {
   grid-column: span 2;
