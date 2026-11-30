@@ -308,7 +308,7 @@ a { color: inherit; }
   flex-direction: column;
 }
 .donate-copy h2 { padding-top: 4%; font-size: clamp(32px, 7.2vw, 45px); line-height: 1.18; margin: 0 0 14px; font-weight: 900; }
-.donate-copy p { padding-top: 2%; margin: 0 0 22px; font-size: clamp(17px, 3.25vw, 22px); max-width:450px; }
+.donate-copy p { padding-top: 2%; margin: 0 0 clamp(36px, 6vw, 50px); font-size: clamp(17px, 3.25vw, 22px); max-width:450px; }
 .donate-button {
   padding-top: 4%;
   display: inline-flex; align-items: center; justify-content: center; gap: 10px;
@@ -393,7 +393,7 @@ footer small { font-size: clamp(8px, 1.3vw, 11px);
 
 .collage-toggle {
   align-self: center;
-  margin: 6px 0;
+  margin: 2px 0;
   padding: 8px 20px;
   border: 2px solid var(--deep-forest);
   background: var(--deep-forest);
@@ -416,6 +416,10 @@ footer small { font-size: clamp(8px, 1.3vw, 11px);
 
 .additional-collage-grid > .collage-item:nth-last-child(-n + 2) {
   grid-column: span 2;
+}
+
+.additional-collage-grid:not([hidden]) {
+  grid-auto-rows: 20vw;
 }
 
 /* Unique Grid Item Variations */
