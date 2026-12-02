@@ -5,6 +5,16 @@ const slideContainer = document.querySelector(".event-slides");
 const dotsContainer = document.querySelector(".event-slide-dots");
 const collageToggle = document.querySelector(".collage-toggle");
 const additionalCollage = document.querySelector("#additional-collage");
+slideshow.setAttribute("tabindex", "0");
+slideshow.addEventListener("keydown", (event) => {
+  if (event.key === "ArrowLeft") {
+    showSlide(currentSlide - 1, "previous");
+    restartAutoplay();
+  } else if (event.key === "ArrowRight") {
+    showSlide(currentSlide + 1, "next");
+    restartAutoplay();
+  }
+});
 const dots = slides.map((slide, index) => {
   const dot = document.createElement("button");
   dot.type = "button";
